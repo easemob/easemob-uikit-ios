@@ -1,0 +1,33 @@
+{
+  "originHash" : "697cc83f4195b645243007a2bff7f6ed704b34e0d7caf3fdf18ce3aedf17a46c",
+  "pins" : [
+    {
+      "identity" : "flanimatedimage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Flipboard/FLAnimatedImage.git",
+      "state" : {
+        "revision" : "d4f07b6f164d53c1212c3e54d6460738b1981e9f",
+        "version" : "1.0.17"
+      }
+    },
+    {
+      "identity" : "hyphenatechat_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/easemob/HyphenateChat_iOS.git",
+      "state" : {
+        "revision" : "172f3e8a15cdafe7241c565889fe08a151017742",
+        "version" : "5.0.0"
+      }
+    },
+    {
+      "identity" : "shengwanginfra_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Shengwang-Lab/ShengwangInfra_iOS.git",
+      "state" : {
+        "revision" : "c6da7b1eed60df758e8c194a3db8daff703b0758",
+        "version" : "1.3.16"
+      }
+    }
+  ],
+  "version" : 3
+}
